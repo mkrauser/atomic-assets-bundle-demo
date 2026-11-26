@@ -1,0 +1,18 @@
+{
+    "scripts": {
+        "dev-server": "rsbuild dev -c rsbuild.config.js",
+        "dev": "rsbuild build -c rsbuild.config.js -m development",
+        "watch": "rsbuild build --watch -c rsbuild.config.js -m development",
+        "build": "rsbuild build -c rsbuild.config.js"
+    },
+    "dependencies": {
+        "stimulus": "^3.2.2"
+    },
+    "devDependencies": {
+        "@hotwired/stimulus": "^3.0.0",
+        "@rsbuild/core": "^1.7.6",
+        "@rsbuild/plugin-sass": "^1.5.3",
+        "@symfony/reprise": "^1.5.0",
+        "sass": "^1.108.2"
+    }
+}
