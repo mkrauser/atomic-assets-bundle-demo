@@ -1,10 +1,13 @@
 {
     "type": "module",
     "scripts": {
-        "dev-server": "rsbuild dev -c rsbuild.config.js",
-        "dev": "rsbuild build -c rsbuild.config.js -m development",
-        "watch": "rsbuild build --watch -c rsbuild.config.js -m development",
-        "build": "rsbuild build -c rsbuild.config.js"
+        "rsbuild:dev-server": "rsbuild dev -c rsbuild.config.js",
+        "rsbuild:dev": "rsbuild build -c rsbuild.config.js -m development",
+        "rsbuild:watch": "rsbuild build --watch -c rsbuild.config.js -m development",
+        "rsbuild:build": "rsbuild build -c rsbuild.config.js",
+        "vite:dev": "vite",
+        "vite:build": "vite build",
+        "vite:watch": "vite build --watch"
     },
     "dependencies": {
         "glob": "^14.0.6",
@@ -15,6 +18,7 @@
         "@rsbuild/core": "^1.7.6",
         "@rsbuild/plugin-sass": "^1.5.3",
         "@symfony/reprise": "^1.5.0",
-        "sass": "^1.108.2"
+        "sass": "^1.108.2",
+        "vite": "^7.3.8"
     }
 }

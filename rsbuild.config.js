@@ -36,7 +36,7 @@ export default defineConfig({
     }), pluginSass()],
     tools: {
         rspack: (config, { appendRules }) => {
-            config.output.hashFunction = 'md4';
+            config.output.hashFunction = 'sha256';
             appendRules({
                 test: /\.twig$/,
                 sideEffects: true,
