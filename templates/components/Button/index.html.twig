@@ -1,0 +1,11 @@
+{% importModule "./button.module.scss" %}
+
+<button type="button" class="{{ scope('button') }}"
+    {{ stimulus_controller('components/Button/button') }}
+    {{ stimulus_action('components/Button/button', 'increment', 'click') }}>
+    <img {{ stimulus_target('components/Button/button', 'icon') }}
+        src="{{ atomic_asset('./sf-logo.png') }}"
+    />
+    <span {{ stimulus_target('components/Button/button', 'label') }}>I've been clicked 0 times</span>
+    {% block content %}{% endblock %}
+</button>

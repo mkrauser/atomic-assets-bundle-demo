@@ -4,7 +4,7 @@
  * This file will be included onto the page via the reprise_entry_script_tags('app') Twig function,
  * which should already be in your base.html.twig.
  */
-import './styles/app.css';
-import '../templates/Components/Button/button.module.scss';
+import "./styles/app.css"
+import "./stimulus_bootstrap"
 
 console.log('This log comes from assets/app.js - welcome to Symfony Reprise! 🎉');

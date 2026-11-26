@@ -35,6 +35,9 @@
             "migrations/.gitignore"
         ]
     },
+    "mak/atomic-asset-bundle": {
+        "version": "dev-main"
+    },
     "phpunit/phpunit": {
         "version": "13.4",
         "recipe": {

@@ -1,4 +1,5 @@
 {
+    "type": "module",
     "scripts": {
         "dev-server": "rsbuild dev -c rsbuild.config.js",
         "dev": "rsbuild build -c rsbuild.config.js -m development",
@@ -6,6 +7,7 @@
         "build": "rsbuild build -c rsbuild.config.js"
     },
     "dependencies": {
+        "glob": "^14.0.6",
         "stimulus": "^3.2.2"
     },
     "devDependencies": {

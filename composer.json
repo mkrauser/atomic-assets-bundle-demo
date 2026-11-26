@@ -23,7 +23,8 @@
         "symfony/ux-twig-component": "^3.8",
         "symfony/yaml": "8.1.*",
         "twig/extra-bundle": "^2.12|^3.0",
-        "twig/twig": "^2.12|^3.0"
+        "twig/twig": "^2.12|^3.0",
+        "mak/atomic-asset-bundle": "dev-main"
     },
     "config": {
         "allow-plugins": {

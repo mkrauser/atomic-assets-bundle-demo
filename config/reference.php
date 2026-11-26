@@ -775,6 +775,12 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         collect_components?: bool|Param, // Collect components instances // Default: true
  *     },
  * }
+ * @psalm-type MakAtomicAssetsConfig = array{
+ *     localIdentName?: scalar|Param|null, // Default: "[hash:base64:5]"
+ *     localIdentContext?: scalar|Param|null, // Default: "%kernel.project_dir%"
+ *     localIdentHashSalt?: scalar|Param|null, // Default: null
+ *     assetPathPrefix?: scalar|Param|null, // Prefix prepended to project-relative asset paths for Symfony manifest lookup, including the trailing slash. // Default: "build/"
+ * }
  * @psalm-type ConfigType = array{
  *     imports?: ImportsConfig,
  *     parameters?: ParametersConfig,
@@ -784,6 +790,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     stimulus?: StimulusConfig,
  *     reprise?: RepriseConfig,
  *     twig_component?: TwigComponentConfig,
+ *     mak_atomic_assets?: MakAtomicAssetsConfig,
  *     "when@dev"?: array{
  *         imports?: ImportsConfig,
  *         parameters?: ParametersConfig,
@@ -795,6 +802,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         stimulus?: StimulusConfig,
  *         reprise?: RepriseConfig,
  *         twig_component?: TwigComponentConfig,
+ *         mak_atomic_assets?: MakAtomicAssetsConfig,
  *     },
  *     "when@prod"?: array{
  *         imports?: ImportsConfig,
@@ -805,6 +813,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         stimulus?: StimulusConfig,
  *         reprise?: RepriseConfig,
  *         twig_component?: TwigComponentConfig,
+ *         mak_atomic_assets?: MakAtomicAssetsConfig,
  *     },
  *     "when@test"?: array{
  *         imports?: ImportsConfig,
@@ -816,6 +825,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         stimulus?: StimulusConfig,
  *         reprise?: RepriseConfig,
  *         twig_component?: TwigComponentConfig,
+ *         mak_atomic_assets?: MakAtomicAssetsConfig,
  *     },
  *     ...<string, ExtensionType|array{ // extra keys must follow the when@%env% pattern or match an extension alias
  *         imports?: ImportsConfig,

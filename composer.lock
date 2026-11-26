@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fc1ff2ea313a4edad7b899f68e54ea40",
+    "content-hash": "0a6128188274c7bd6e851682f15b26cb",
     "packages": [
         {
             "name": "doctrine/collections",
@@ -1128,6 +1128,70 @@
                 "source": "https://github.com/doctrine/sql-formatter/tree/1.5.4"
             },
             "time": "2026-02-08T16:21:46+00:00"
+        },
+        {
+            "name": "mak/atomic-asset-bundle",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/mkrauser/atomic-assets-bundle.git",
+                "reference": "c89d0b2863f8a60dd9b1f1369a08582be118345c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/mkrauser/atomic-assets-bundle/zipball/c89d0b2863f8a60dd9b1f1369a08582be118345c",
+                "reference": "c89d0b2863f8a60dd9b1f1369a08582be118345c",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.2",
+                "symfony/asset": "^6.4|^7.0|^8.0",
+                "symfony/config": "^6.4|^7.0|^8.0",
+                "symfony/filesystem": "^6.4|^7.0|^8.0",
+                "symfony/framework-bundle": "^6.4|^7.0|^8.0",
+                "symfony/twig-bundle": "^6.4|^7.0|^8.0",
+                "twig/twig": "^3.12"
+            },
+            "replace": {
+                "mak/css-module-bundle": "@stable"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^12.2@dev",
+                "rector/rector": "^2.0"
+            },
+            "default-branch": true,
+            "type": "symfony-bundle",
+            "autoload": {
+                "psr-4": {
+                    "Mak\\AtomicAssetsBundle\\": "."
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Matthias Krauser",
+                    "email": "matthias@krauser.eu"
+                }
+            ],
+            "description": "A Symfony bundle to use assets (js, images, css with css-modules) from within the template directory with twig and webpack encore",
+            "homepage": "https://twig.symfony.com",
+            "keywords": [
+                "bundle",
+                "css-modules",
+                "twig"
+            ],
+            "support": {
+                "issues": "https://github.com/mkrauser/atomic-assets-bundle/issues",
+                "source": "https://github.com/mkrauser/atomic-assets-bundle/tree/main"
+            },
+            "time": "2026-11-25T09:28:56+00:00"
         },
         {
             "name": "phpdocumentor/reflection-common",
@@ -7909,7 +7973,9 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "mak/atomic-asset-bundle": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
